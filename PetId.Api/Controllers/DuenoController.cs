@@ -2,7 +2,7 @@
 using Microsoft.AspNetCore.Mvc;
 using PetId.Core.Dtos;
 using PetId.Core.Interfaces;
-
+using System.Security.Claims;
 namespace PetId.Api.Controllers
 {
     [ApiController]
@@ -11,10 +11,12 @@ namespace PetId.Api.Controllers
     public class DuenoController : ControllerBase
     {
         private readonly IDuenoRepository _duenoRepository;
+        private readonly IUsuarioService _usuarioService;
 
-        public DuenoController(IDuenoRepository duenoRepository)
+        public DuenoController(IDuenoRepository duenoRepository, IUsuarioService usuarioService)
         {
             _duenoRepository = duenoRepository;
+            _usuarioService = usuarioService;
         }
 
         [HttpGet]
@@ -40,13 +42,35 @@ namespace PetId.Api.Controllers
             if (!ModelState.IsValid)
                 return BadRequest(ModelState);
 
-            var usuario = User.Identity?.Name ?? "SYSTEM"; // luego lo mejoramos
+            var usuario = User.Identity?.Name ?? "SYSTEM";
 
-            var id = await _duenoRepository.GuardarAsync(request, usuario);
-            var creado = await _duenoRepository.ObtenerPorIdAsync(id);
+            // 1. Crear/guardar dueño
+            var idDueno = await _duenoRepository.GuardarAsync(request, usuario);
+            var creado = await _duenoRepository.ObtenerPorIdAsync(idDueno);
 
-            return CreatedAtAction(nameof(GetById), new { id }, creado);
+            // 2. Obtener IdUsuario desde el token (ClaimTypes.NameIdentifier)
+            var idUsuarioClaim = User.FindFirst(ClaimTypes.NameIdentifier)?.Value;
+
+            if (long.TryParse(idUsuarioClaim, out var idUsuario))
+            {
+                var asignacion = await _usuarioService.AsignarDuenoAsync(idUsuario, idDueno, usuario);
+
+                // Si quieres, puedes incluir el resultado de la asignación en la respuesta
+                if (asignacion.Codigo != 1)
+                {
+                    // No cortamos la creación del dueño, pero avisamos
+                    return Ok(new
+                    {
+                        dueno = creado,
+                        asignacion
+                    });
+                }
+            }
+
+            // 3. Respuesta normal (si no pudimos obtener IdUsuario, solo devolvemos el dueño)
+            return CreatedAtAction(nameof(GetById), new { id = idDueno }, creado);
         }
+
 
         [HttpPut("{id:long}")]
         public async Task<IActionResult> Update(long id, [FromBody] DuenoGuardarRequestDto request)

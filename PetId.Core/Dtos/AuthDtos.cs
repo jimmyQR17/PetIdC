@@ -11,7 +11,7 @@
         public long IdUsuario { get; set; }
         public string UsuarioLogin { get; set; } = string.Empty;
         public string? Email { get; set; }
-        public string Rol { get; set; } = string.Empty;
+        public int IdRol { get; set; }
         public long? IdDueno { get; set; }
         public int? IdVeterinario { get; set; }
     }

@@ -28,3 +28,19 @@ C:\Users\Jimmy Quichca\source\repos\PetId\PetId.Infrastructure\obj\Debug\net8.0\
 C:\Users\Jimmy Quichca\source\repos\PetId\PetId.Infrastructure\obj\Debug\net8.0\refint\PetId.Infrastructure.dll
 C:\Users\Jimmy Quichca\source\repos\PetId\PetId.Infrastructure\obj\Debug\net8.0\PetId.Infrastructure.pdb
 C:\Users\Jimmy Quichca\source\repos\PetId\PetId.Infrastructure\obj\Debug\net8.0\ref\PetId.Infrastructure.dll
+C:\Users\gzamata\source\repos\PetIdC\PetId.Infrastructure\bin\Debug\net8.0\PetId.Infrastructure.deps.json
+C:\Users\gzamata\source\repos\PetIdC\PetId.Infrastructure\bin\Debug\net8.0\PetId.Infrastructure.dll
+C:\Users\gzamata\source\repos\PetIdC\PetId.Infrastructure\bin\Debug\net8.0\PetId.Infrastructure.pdb
+C:\Users\gzamata\source\repos\PetIdC\PetId.Infrastructure\bin\Debug\net8.0\PetId.Core.dll
+C:\Users\gzamata\source\repos\PetIdC\PetId.Infrastructure\bin\Debug\net8.0\PetId.Core.pdb
+C:\Users\gzamata\source\repos\PetIdC\PetId.Infrastructure\obj\Debug\net8.0\PetId.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\gzamata\source\repos\PetIdC\PetId.Infrastructure\obj\Debug\net8.0\PetId.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gzamata\source\repos\PetIdC\PetId.Infrastructure\obj\Debug\net8.0\PetId.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\gzamata\source\repos\PetIdC\PetId.Infrastructure\obj\Debug\net8.0\PetId.Infrastructure.AssemblyInfo.cs
+C:\Users\gzamata\source\repos\PetIdC\PetId.Infrastructure\obj\Debug\net8.0\PetId.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\gzamata\source\repos\PetIdC\PetId.Infrastructure\obj\Debug\net8.0\PetId.Infrastructure.sourcelink.json
+C:\Users\gzamata\source\repos\PetIdC\PetId.Infrastructure\obj\Debug\net8.0\PetId.In.00EB2DDE.Up2Date
+C:\Users\gzamata\source\repos\PetIdC\PetId.Infrastructure\obj\Debug\net8.0\PetId.Infrastructure.dll
+C:\Users\gzamata\source\repos\PetIdC\PetId.Infrastructure\obj\Debug\net8.0\refint\PetId.Infrastructure.dll
+C:\Users\gzamata\source\repos\PetIdC\PetId.Infrastructure\obj\Debug\net8.0\PetId.Infrastructure.pdb
+C:\Users\gzamata\source\repos\PetIdC\PetId.Infrastructure\obj\Debug\net8.0\ref\PetId.Infrastructure.dll

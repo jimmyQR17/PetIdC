@@ -1,25 +1,27 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Jimmy Quichca\\source\\repos\\PetId\\PetId.Infrastructure\\PetId.Infrastructure.csproj": {}
+    "C:\\Users\\gzamata\\source\\repos\\PetIdC\\PetId.Infrastructure\\PetId.Infrastructure.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Jimmy Quichca\\source\\repos\\PetId\\PetId.Core\\PetId.Core.csproj": {
+    "C:\\Users\\gzamata\\source\\repos\\PetIdC\\PetId.Core\\PetId.Core.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Jimmy Quichca\\source\\repos\\PetId\\PetId.Core\\PetId.Core.csproj",
+        "projectUniqueName": "C:\\Users\\gzamata\\source\\repos\\PetIdC\\PetId.Core\\PetId.Core.csproj",
         "projectName": "PetId.Core",
-        "projectPath": "C:\\Users\\Jimmy Quichca\\source\\repos\\PetId\\PetId.Core\\PetId.Core.csproj",
-        "packagesPath": "C:\\Users\\Jimmy Quichca\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Jimmy Quichca\\source\\repos\\PetId\\PetId.Core\\obj\\",
+        "projectPath": "C:\\Users\\gzamata\\source\\repos\\PetIdC\\PetId.Core\\PetId.Core.csproj",
+        "packagesPath": "C:\\Users\\gzamata\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\gzamata\\source\\repos\\PetIdC\\PetId.Core\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
+          "C:\\Program Files (x86)\\Microsoft\\Xamarin\\NuGet\\"
         ],
         "configFilePaths": [
-          "C:\\Users\\Jimmy Quichca\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\gzamata\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Xamarin.Offline.config"
         ],
         "originalTargetFrameworks": [
           "net8.0"
@@ -27,7 +29,6 @@
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "C:\\Program Files\\dotnet\\library-packs": {},
-          "C:\\Users\\Public\\Documents\\Infragistics\\NuGet\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -46,7 +47,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.300"
+        "SdkAnalysisLevel": "10.0.100"
       },
       "frameworks": {
         "net8.0": {
@@ -67,26 +68,28 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\Jimmy Quichca\\source\\repos\\PetId\\PetId.Infrastructure\\PetId.Infrastructure.csproj": {
+    "C:\\Users\\gzamata\\source\\repos\\PetIdC\\PetId.Infrastructure\\PetId.Infrastructure.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Jimmy Quichca\\source\\repos\\PetId\\PetId.Infrastructure\\PetId.Infrastructure.csproj",
+        "projectUniqueName": "C:\\Users\\gzamata\\source\\repos\\PetIdC\\PetId.Infrastructure\\PetId.Infrastructure.csproj",
         "projectName": "PetId.Infrastructure",
-        "projectPath": "C:\\Users\\Jimmy Quichca\\source\\repos\\PetId\\PetId.Infrastructure\\PetId.Infrastructure.csproj",
-        "packagesPath": "C:\\Users\\Jimmy Quichca\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Jimmy Quichca\\source\\repos\\PetId\\PetId.Infrastructure\\obj\\",
+        "projectPath": "C:\\Users\\gzamata\\source\\repos\\PetIdC\\PetId.Infrastructure\\PetId.Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\gzamata\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\gzamata\\source\\repos\\PetIdC\\PetId.Infrastructure\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
+          "C:\\Program Files (x86)\\Microsoft\\Xamarin\\NuGet\\"
         ],
         "configFilePaths": [
-          "C:\\Users\\Jimmy Quichca\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\gzamata\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Xamarin.Offline.config"
         ],
         "originalTargetFrameworks": [
           "net8.0"
@@ -94,15 +97,14 @@
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "C:\\Program Files\\dotnet\\library-packs": {},
-          "C:\\Users\\Public\\Documents\\Infragistics\\NuGet\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\Jimmy Quichca\\source\\repos\\PetId\\PetId.Core\\PetId.Core.csproj": {
-                "projectPath": "C:\\Users\\Jimmy Quichca\\source\\repos\\PetId\\PetId.Core\\PetId.Core.csproj"
+              "C:\\Users\\gzamata\\source\\repos\\PetIdC\\PetId.Core\\PetId.Core.csproj": {
+                "projectPath": "C:\\Users\\gzamata\\source\\repos\\PetIdC\\PetId.Core\\PetId.Core.csproj"
               }
             }
           }
@@ -117,7 +119,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.300"
+        "SdkAnalysisLevel": "10.0.100"
       },
       "frameworks": {
         "net8.0": {
@@ -156,7 +158,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

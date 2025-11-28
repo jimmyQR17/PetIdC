@@ -20,6 +20,7 @@ builder.Services.AddScoped<ITokenRepository, TokenRepository>();
 builder.Services.AddScoped<IReporteMascotaEncontradaRepository, ReporteMascotaEncontradaRepository>();
 
 // 3. Services (CORREGIDO)
+builder.Services.AddScoped<IUsuarioService, UsuarioService>();
 builder.Services.AddScoped<ITokenService, TokenService>();
 builder.Services.AddScoped<IReporteMascotaEncontradaService, ReporteMascotaEncontradaService>();
 

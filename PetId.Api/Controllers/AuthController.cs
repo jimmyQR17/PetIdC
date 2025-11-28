@@ -52,7 +52,7 @@ namespace PetId.Api.Controllers
             {
                 new Claim("idUsuario", user.IdUsuario.ToString()),
                 new Claim("username", user.UsuarioLogin),
-                new Claim("rol", user.Rol ?? "USER")
+                new Claim("IdRol", user.IdRol.ToString())
             };
 
             var expires = DateTime.UtcNow.AddMinutes(_jwtOptions.ExpiresMinutes);
